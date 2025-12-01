@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول - معهد اللغات العالمي</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Tahoma;
+      background: linear-gradient(135deg, #4fa3ff, #003d99);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .login-box {
+      width: 320px;
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 0 20px #0006;
+    }
+
+    .login-box input {
+      width: 90%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    .login-box button {
+      width: 95%;
+      padding: 12px;
+      background: #003d99;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .login-box button:hover {
+      background: #0055cc;
+    }
+
+    .login-logo {
+      width: 200px;
+      margin-bottom: 25px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="login-box">
+    <img src="logo.png1.png" class="login-logo" alt="شعار المعهد">
+
+    <h2>تسجيل الدخول</h2>
+
+    <input type="text" id="user" placeholder="اسم المستخدم">
+    <input type="password" id="pass" placeholder="كلمة المرور">
+
+    <button onclick="login()">دخول</button>
+
+    <p id="message" style="color:red; font-weight:bold;"></p>
+</div>
+
+<script>
+function login() {
+  let user = document.getElementById("user").value;
+  let pass = document.getElementById("pass").value;
+
+  let correctUser = "a";
+  let correctPass = "1";
+
+  if (user === correctUser && pass === correctPass) {
+      window.location.href = "project.html"; // الانتقال للصفحة الرئيسية
+  } else {
+      document.getElementById("message").innerHTML = "❌ اسم المستخدم أو كلمة المرور غير صحيح";
+  }
+}
+</script>
+
+</body>
+</html>
