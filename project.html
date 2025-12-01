@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>معهد اللغات العالمي</title>
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/*----------------------------------
+       تنسيق صفحتك الأصلي
+----------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Tajawal", sans-serif;
+    background: linear-gradient(100deg, #62d4e3, #50d6b9);
+    color: #0e0326;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #438ce5, #0d47a1);
+    color: white;
+    padding: 50px 0;
+    text-align: center;
+    box-shadow: 0 5px 100px rgba(0, 0, 0, 0.4);
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: white;
+    max-width: 900px;
+    margin: -30px auto 0;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.btn {
+    padding: 14px 30px;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    min-width: 180px;
+    font-weight: bold;
+}
+
+.btn-login {
+    background: linear-gradient(to right, #4caf50, #2e7d32);
+}
+
+.btn-register {
+    background: linear-gradient(to right, #ff9800, #f57c00);
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* Booking Form */
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+
+
+
+<!-- ✨ محتوى الموقع (مخفي أول ما تفتح الصفحة) -->
+
+
+<header>
+     <img src="logo.png.png" alt="شعار المعهد" style="width:200px; margin-bottom:20px;">
+    <div class="header-content">
+      <h1>معهد اللغات العالمي</h1>
+      <p>نُعلّمك لغة العالم بلغتك ❤️ | إنجليزي • عربي • فرنسي • صيني • تركي</p>
+    </div>
+</header>
+
+<div class="hero">
+    <h2>مرحبًا بك في عائلة مُتعلمي اللغات!</h2>
+    <p>نوفّر لك أفضل أساتذة اللغات حول العالم بأسعار مناسبة.</p>
+
+    <div class="auth-buttons" style="margin-top:20px;">
+      
+    <a href="info.html" 
+       style="
+       display:inline-block;
+       background:linear-gradient(to right,#c5a35b,#e8d3a0);
+       padding:12px 25px;
+       border-radius:12px;
+       color:black;
+       font-weight:bold;
+       font-size:20px;
+       text-decoration:none;
+       box-shadow:0 0 10px #00000040;">
+       لمعلومات عن معهدنا اضغط هنا
+    </a>
+</div>
+      
+    </div>
+</div>
+<div style="
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10px;
+">
+    <button onclick="location.href='DOCTOR.html'"
+        style="
+            width: 200px;
+            height: 40px;
+            border: none;
+            background: #810e5c;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        ">
+        الذهاب إلى صفحة doctor
+    </button>
+</div>
+
+
+<!-- نموذج الحجز -->
+ <div class="container" id="bookingForm">
+   
+<!-- نموذج الحجز (نضعه هنا كـ "صفحة داخلية") -->  <div class="container" id="bookingForm"><h2 style="text-align: center; margin: 30px 0; color: #0d47a1;">نموذج الحجز</h2>
+
+
+
+<!-- هنا نضع نموذج الحجز السابق مع تعديل بسيط في الألوان ليتناسق -->
+
+<form style="background: white; padding: 25px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+
+  
+
+  <div class="form-group" style="margin-bottom: 20px;">
+
+    <label for="language" style="display: block; margin-bottom: 8px; font-weight: 600;">اختر اللغة:</label>
+
+    <select id="language" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px; font-family: 'Tajawal', sans-serif;">
+
+      <option value="">-- اختر اللغة --</option>
+
+      <option value="english">الإنجليزية</option>
+
+      <option value="arabic">العربية</option>
+
+      <option value="french">الفرنسية</option>
+
+      <option value="chinese">الصينية</option>
+
+      <option value="turkish">التركية</option>
+
+    </select>
+
+  </div>
+
+
+
+  <div class="form-group" style="margin-bottom: 20px;">
+
+    <label style="display: block; margin-bottom: 8px; font-weight: 600;">نوع الكورس:</label>
+
+    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+
+      <label style="display: flex; align-items: center; gap: 8px;">
+
+        <input type="radio" name="courseType" value="regular" required> عادي
+
+      </label>
+
+      <label style="display: flex; align-items: center; gap: 8px;">
+
+        <input type="radio" name="courseType" value="intensive"> مكثّف
+
+      </label>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="form-group" style="margin-bottom: 20px;">
+
+    <label for="hours" style="display: block; margin-bottom: 8px; font-weight: 600;">عدد الساعات الأسبوعية:</label>
+
+    <select id="hours" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;">
+
+      <option value="">-- اختر عدد الساعات --</option>
+
+      <option value="2">2 ساعة</option>
+
+      <option value="4">4 ساعات</option>
+
+      <option value="6">6 ساعات</option>
+
+      <option value="8">8 ساعات</option>
+
+      <option value="10">10 ساعات</option>
+
+    </select>
+
+  </div>
+
+
+
+  <div class="form-group" style="margin-bottom: 20px;">
+
+    <label style="display: block; margin-bottom: 8px; font-weight: 600;">الأيام المتاحة:</label>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+
+      <label style="display: flex; align-items: center; gap: 6px;"><input type="checkbox" name="days"> الأحد</label>
+
+      <label style="display: flex; align-items: center; gap: 6px;"><input type="checkbox" name="days"> الإثنين</label>
+
+      <label style="display: flex; align-items: center; gap: 6px;"><input type="checkbox" name="days"> الثلاثاء</label>
+
+      <label style="display: flex; align-items: center; gap: 6px;"><input type="checkbox" name="days"> الأربعاء</label>
+
+      <label style="display: flex; align-items: center; gap: 6px;"><input type="checkbox" name="days"> الخميس</label>
+
+      <label style="display: flex; align-items: center; gap: 6px;"><input type="checkbox" name="days"> الجمعة</label>
+
+      <label style="display: flex; align-items: center; gap: 6px;"><input type="checkbox" name="days"> السبت</label>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="form-group" style="margin-bottom: 20px;">
+
+    <label for="time" style="display: block; margin-bottom: 8px; font-weight: 600;">الوقت المفضّل:</label>
+
+    <select id="time" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;">
+
+      <option value="">-- اختر الوقت --</option>
+
+      <option value="morning">9:00 – 11:00 صباحًا</option>
+
+      <option value="afternoon">1:00 – 3:00 ظهرًا</option>
+
+      <option value="evening">5:00 – 7:00 مساءً</option>
+
+      <option value="custom">وقت مخصص</option>
+
+    </select>
+
+  </div>
+
+
+
+  <div class="form-group" style="margin-bottom: 20px;">
+
+    <label for="teacher" style="display: block; margin-bottom: 8px; font-weight: 600;">اختر المدرّس (اختياري):</label>
+
+    <select id="teacher" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;">
+
+      <option value="">أي مدرّس متاح</option>
+
+      <option value="ahmed">الأستاذ أحمد (الإنجليزية)</option>
+
+      <option value="layla">الدكتورة ليلى (الفرنسية)</option>
+
+      <option value="yusuf">الأستاذ يوسف (التركية)</option>
+
+      <option value="fang">المدرّسة فانغ (الصينية)</option>
+
+      <option value="khalid">الأستاذ خالد (العربية)</option>
+
+    </select>
+
+  </div>
+
+
+
+  <div class="form-group" style="margin-bottom: 20px;">
+
+    <label for="name" style="display: block; margin-bottom: 8px; font-weight: 600;">الاسم الكامل:</label>
+
+    <input type="text" id="name" placeholder="أدخل اسمك الكامل" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;">
+
+  </div>
+
+
+
+  <div class="form-group" style="margin-bottom: 20px;">
+
+    <label for="phone" style="display: block; margin-bottom: 8px; font-weight: 600;">رقم الجوال:</label>
+
+    <input type="tel" id="phone" placeholder="05XXXXXXXX" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;">
+
+  </div>
+
+
+
+  <div class="form-group" style="margin-bottom: 20px;">
+
+    <label for="email" style="display: block; margin-bottom: 8px; font-weight: 600;">البريد الإلكتروني:</label>
+
+    <input type="email" id="email" placeholder="example@email.com" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;">
+
+  </div>
+
+
+
+  <div class="form-group" style="margin-bottom: 25px;">
+
+    <label for="level" style="display: block; margin-bottom: 8px; font-weight: 600;">مستوى اللغة:</label>
+
+    <select id="level" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;">
+
+      <option value="">-- اختر مستواك --</option>
+
+      <option value="beginner">مبتدئ</option>
+
+      <option value="intermediate">متوسط</option>
+
+      <option value="advanced">متقدم</option>
+
+    </select>
+
+  </div>
+
+
+
+
+    <form>
+       <!-- ... نفس نموذجك بدون تعديل ... -->
+
+       <button type="button" onclick="confirmBooking()" 
+       style="width: 100%; padding: 14px; background: linear-gradient(to right, #1e88e5, #0d47a1); color: white; border: none; border-radius: 8px; font-size: 18px; font-weight: bold; cursor: pointer; transition: opacity 0.3s;">
+       تأكيد الحجز ودفع 50 ريال
+       </button>
+    </form>
+</div>
+
+<footer><img src="logo.png" style="width: 900 px"></br> &copy; 2025 معهد اللغات العالمي. جميع الحقوق محفوظة. </footer>
+
+<!-- ::::::::::::::: كود تسجيل الدخول + رسالة التأكيد ::::::::::::::: -->
+<script>
+
+// -------------------------
+// 💙 الدخول مرة واحدة فقط
+// -------------------------
+window.onload = function() {
+    if (localStorage.getItem("loggedIn") === "true") {
+        document.getElementById("login-overlay").style.display = "none";
+        document.getElementById("page-content").style.display = "block";
+    }
+};
+
+
+
+// -------------------------
+// 💙 رسالة تأكيد الحجز
+// -------------------------
+function confirmBooking() {
+    alert("🎉 تم الحجز بنجاح!\nسيتم التواصل معك خلال 24 ساعة.");
+}
+
+</script>
+
+</body>
+</html>
